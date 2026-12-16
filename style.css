@@ -1,0 +1,83 @@
+.container{
+    display:flex;
+}
+nav a{
+    flex:1;
+    text-decoration: none;
+    font-size: 30pt;
+    background-color: rgb(255, 168, 37);
+}
+nav a:hover{
+    background-color:firebrick;
+    text-decoration:brown;
+}
+.head{
+    justify-content: center;
+    align-items: center;
+    height:150px;
+    color:crimson
+}
+.head h1{
+    font-size:100px;
+}
+
+.round{
+    background-image:url("Camel.jpg");
+    background-size: cover;
+}
+p{
+    font-family:'Franklin Gothic Medium';
+    font-size:x-large
+    
+}
+#footer{
+    display:flex;
+}
+    
+#footer{
+    flex:1;
+    color:White;
+    margin-top:670px;
+    font-family:Arial;
+
+}
+#pic{
+    text-align:center;
+    color:orangered;
+    font-family:Arial;
+    flex:1;
+    background-color: aliceblue;
+    
+}
+.pic2{
+
+
+}
+#main{
+    flex:4;
+    color:aliceblue;
+    text-decoration: double;
+}
+.sculpture{
+    display:flex;
+    flex:1;
+    color:yellow;
+}
+.sculp{
+    background-color:darksalmon;
+}
+
+.sculpture{
+    border:5px solid rgb(194, 0, 0);
+    background-color:rgb(71, 0, 0);
+}
+#menu{
+    font-family:Arial;
+    text-align:center;
+    text-size-adjust: 10px;
+    background-color:white;
+}
+.chefs{
+    background-image:url(salt.jpg) ;
+    background-size: cover;
+}
