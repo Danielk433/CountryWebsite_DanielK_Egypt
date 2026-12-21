@@ -27,36 +27,41 @@ nav a:hover{
 }
 p{
     font-family:'Franklin Gothic Medium';
-    font-size:x-large
+    font-size:medium;
     
 }
 #footer{
     display:flex;
+    flex:1;
 }
     
 #footer{
-    flex:1;
-    color:White;
-    margin-top:670px;
-    font-family:Arial;
+    justify-content: center;
+    border-radius:15px;
+    background-color: tan;
+    border: black 2px solid;
+    padding: 10px;
+    margin: 20px;
+
+    
 
 }
+
 #pic{
     text-align:center;
-    color:orangered;
+    color:white;
     font-family:Arial;
     flex:1;
-    background-color: aliceblue;
+    font-size:x-large;
+
     
 }
-.pic2{
 
-
-}
 #main{
     flex:4;
     color:aliceblue;
     text-decoration: double;
+
 }
 .sculpture{
     display:flex;
@@ -74,10 +79,61 @@ p{
 #menu{
     font-family:Arial;
     text-align:center;
-    text-size-adjust: 10px;
     background-color:white;
 }
 .chefs{
-    background-image:url(salt.jpg) ;
+    background-image:url(culinary.jpg) ;
     background-size: cover;
+}
+.picture img{
+    width:200px;
+    height:225px;
+
+
+
+}
+.picture{
+    flex-direction:column;
+    flex:1;
+    border: solid black 1px;
+    margin:20px;
+    border-radius:15px;
+    justify-content:center;
+    align-items:center;
+    padding:15px;
+    background-color: antiquewhite;
+    left:100px;
+}
+.city{
+    display:flex;
+}
+.city{
+    font-family:Arial;
+    flex-direction:column;
+    flex:1;
+    border: solid black 5px;
+    margin:20px;
+    border-radius:15px;
+    justify-content:center;
+    align-items:center;
+    padding:15px;
+    background-color: antiquewhite;
+    font-size:xx-large;
+
+
+}
+.cities{
+    background-color: orange;
+}
+.mine{
+    color:rgb(102, 0, 0)
+}
+.dessert{
+    
+}
+#pic img:hover{
+    filter:blur(20px)
+}
+*{
+    transition:4s;
 }
